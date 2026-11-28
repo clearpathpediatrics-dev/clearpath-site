@@ -1,5 +1,89 @@
 [
   {
+    "slug": "pediatric-care-plan-complex-needs-contents-2",
+    "title": "What a Pediatric Care Plan Should Contain for a Child With Complex Needs",
+    "excerpt": "A clear, parent-friendly checklist of what belongs in your child's pediatric care plan so every provider, caregiver, and family member works from the same page.",
+    "metaDescription": "Learn what a pediatric care plan should contain for a child with complex needs, with a practical checklist to help you organize every detail in one place.",
+    "tags": [
+      "pediatric care plan",
+      "complex needs child",
+      "care team coordination",
+      "pediatric care navigation",
+      "medical documentation"
+    ],
+    "topic": "Care Team Coordination",
+    "clusterKey": "coordination",
+    "iso": "2026-11-28",
+    "prettyDate": "November 28, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "What should a pediatric care plan say about daily routines and emergencies?",
+        "a": "It should describe your child's daily rhythm — feeding, medication times, sleep, comfort strategies, and distress cues — in enough detail for a qualified caregiver to follow. For emergencies, it should hold the written instructions your licensed providers have already given you, including what they consider urgent for your child and which facility to use. It organizes professional guidance; it never replaces calling your provider or emergency services."
+      },
+      {
+        "q": "How often should a pediatric care plan be updated?",
+        "a": "Review it after any hospital stay, medication change, new diagnosis, or major specialist visit, and do a full review every few months even when nothing has changed. Date each version and note what changed so you and your providers always know which copy is current. Keep both a printed and a digital copy so accurate information travels with whoever is caring for your child."
+      }
+    ]
+  },
+  {
+    "slug": "keep-pediatric-care-team-same-medication-list",
+    "title": "How to Keep Every Pediatric Care Team Working From the Same Medication List",
+    "excerpt": "When your child sees multiple providers, a single shared medication list keeps everyone on the same page. Here's a practical, parent-friendly way to build and maintain one.",
+    "metaDescription": "Learn how to keep one accurate pediatric medication list that every provider, specialist, and school uses so your child's care team stays in sync and safe.",
+    "tags": [
+      "pediatric medication list",
+      "care team coordination",
+      "pediatric care navigation",
+      "medication reconciliation",
+      "complex pediatric care"
+    ],
+    "topic": "Care Team Coordination",
+    "clusterKey": "coordination",
+    "iso": "2026-11-28",
+    "prettyDate": "November 28, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I make sure a new pediatric specialist has the right medication list?",
+        "a": "Bring your master list printed and on your phone, give a copy at check-in, and ask them to enter it into their system. Don't assume records transfer automatically between separate clinics and hospitals. Confirm the specialist knows who else prescribes for your child and ask that any new prescription be shared back with your pediatrician, who often coordinates overall care."
+      },
+      {
+        "q": "What's the fastest way to update every pediatric care team after a medication change?",
+        "a": "Decide ahead of time who needs to know — usually the pediatrician, overlapping specialists, your pharmacy, and the school nurse. When a change happens, update your master list first, then send the revised, dated version through each team's preferred channel, such as a portal message, phone call, or updated school form, so everyone works from the same current copy."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-medical-summary-babysitter-respite-carer-3",
+    "title": "How to Prepare a Pediatric Medical Summary for a Babysitter or Respite Carer",
+    "excerpt": "Leaving your child with a babysitter or respite carer is easier when the key information is organized in one place. Here's a practical, parent-tested way to build a medical summary they can actually use.",
+    "metaDescription": "Learn how to prepare a clear pediatric medical summary for a babysitter or respite carer, so your child's care stays consistent and everyone feels confident.",
+    "tags": [
+      "pediatric medical summary",
+      "respite care",
+      "babysitter care plan",
+      "pediatric paperwork",
+      "caregiver instructions"
+    ],
+    "topic": "Medical Paperwork & Organisation",
+    "clusterKey": "organising",
+    "iso": "2026-11-28",
+    "prettyDate": "November 28, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "What should a babysitter or respite carer's medical summary include?",
+        "a": "Include your child's basic details and a recent photo, emergency contacts, documented allergies and the response your provider gave you, current medications copied exactly as prescribed, the daily routine and comfort needs, and any equipment or devices with who to call if something isn't working. Put the most urgent information at the top."
+      },
+      {
+        "q": "How do I write a medical summary so a non-medical person can follow it?",
+        "a": "Use short, plain sentences with one instruction per line and avoid abbreviations. Copy medication details exactly from the label or care plan, note what's normal for your child, and write out any 'if this, then do this' instructions your provider gave you. Review it in person with the carer before you leave and add a clear 'when in doubt, call me' line."
+      }
+    ]
+  },
+  {
     "slug": "keep-or-throw-pediatric-paperwork-2",
     "title": "What to Keep and What to Throw Away in Pediatric Paperwork: A Parent's Guide",
     "excerpt": "Drowning in pediatric paperwork? Here's a clear, practical guide to what you should keep forever, what to hold temporarily, and what you can safely recycle.",
