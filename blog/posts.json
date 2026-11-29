@@ -1,5 +1,89 @@
 [
   {
+    "slug": "document-pediatric-equipment-need-insurance-request-3",
+    "title": "How to Document Pediatric Equipment Need for an Insurance Request: A Parent's Guide",
+    "excerpt": "A practical, step-by-step guide to organizing the paperwork and clinical documentation your child's insurer typically wants when you request durable medical equipment.",
+    "metaDescription": "Learn how to document pediatric DME equipment need for an insurance request, including the paperwork and details that keep your submission moving forward.",
+    "tags": [
+      "pediatric DME",
+      "insurance request",
+      "durable medical equipment",
+      "equipment documentation",
+      "pediatric care navigation"
+    ],
+    "topic": "Home Nursing, DME & Supplies",
+    "clusterKey": "home-dme",
+    "iso": "2026-11-29",
+    "prettyDate": "November 29, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "What makes a Letter of Medical Necessity strong?",
+        "a": "A strong Letter of Medical Necessity connects the child's condition, the specific functional difficulty the equipment addresses, and why that particular item is appropriate. It should be specific — describing exactly what the child cannot do safely without it, how often it's used, and what has been tried — rather than general statements that a child 'would benefit from' an item."
+      },
+      {
+        "q": "How do I document equipment need if my child's condition is stable but ongoing?",
+        "a": "For stable, long-term needs, document continuity and function rather than change. Show that the equipment maintains safety, function, or independence that would be lost without it. Keep a brief running log of daily use and any growth or wear affecting fit, since consistent records over months often matter more than a single event when renewing or replacing an item."
+      }
+    ]
+  },
+  {
+    "slug": "replace-pediatric-wheelchair-stander-as-child-grows-2",
+    "title": "How to Get a Pediatric Wheelchair or Stander Replaced as Your Child Grows",
+    "excerpt": "A practical, parent-friendly guide to organizing the paperwork, evaluations, and DME steps involved in replacing a pediatric wheelchair or stander as your child outgrows it.",
+    "metaDescription": "Learn how to get a pediatric wheelchair or stander replaced as your child grows, from documentation to DME timelines, so equipment keeps fitting right.",
+    "tags": [
+      "pediatric wheelchair replacement",
+      "pediatric stander",
+      "durable medical equipment",
+      "pediatric DME",
+      "mobility equipment for kids"
+    ],
+    "topic": "Home Nursing, DME & Supplies",
+    "clusterKey": "home-dme",
+    "iso": "2026-11-29",
+    "prettyDate": "November 29, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Who needs to be involved to replace pediatric mobility equipment?",
+        "a": "Typically a prescribing provider, a physical or occupational therapist who performs a seating and mobility evaluation, and a durable medical equipment (DME) supplier who fits, orders, and delivers the equipment. Parents help connect these people and keep the process moving by asking each one what they need from the others and when."
+      },
+      {
+        "q": "How often can a pediatric wheelchair or stander be replaced?",
+        "a": "This depends entirely on your specific insurance plan or funding program, not a universal rule. Pediatric equipment is often reviewed differently because children grow, and documentation showing the child has outgrown the equipment is usually central. Call your insurer or program directly to ask about their pediatric replacement policy and required documentation."
+      }
+    ]
+  },
+  {
+    "slug": "hand-over-pediatric-care-change-pediatricians-2",
+    "title": "How to Hand Over Pediatric Care When You Change Pediatricians: A Parent's Checklist",
+    "excerpt": "Switching pediatricians doesn't have to mean starting over. Here's a practical, step-by-step way to transfer records, organize history, and keep your child's care continuous.",
+    "metaDescription": "Changing pediatricians? Learn how to hand over your child's pediatric care smoothly, gather records, and keep continuity so nothing falls through the cracks.",
+    "tags": [
+      "pediatric care transfer",
+      "changing pediatricians",
+      "pediatric records",
+      "care team coordination",
+      "transferring medical records"
+    ],
+    "topic": "Care Team Coordination",
+    "clusterKey": "coordination",
+    "iso": "2026-11-29",
+    "prettyDate": "November 29, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I make sure my new pediatrician actually gets the records?",
+        "a": "Don't assume the transfer happened automatically. Confirm from both sides: ask your old office when and how they sent the records, then call the new office before your appointment to verify they received and can open them. Carry your own complete copy as a backup so your new pediatrician always has the full picture."
+      },
+      {
+        "q": "What should I tell my child's specialists about the switch?",
+        "a": "Notify each specialist's office of the change and give them the new practice's name, phone, and fax so they can update the primary care provider on record. This keeps referral loops and reports flowing to the right pediatrician instead of the old one."
+      }
+    ]
+  },
+  {
     "slug": "pediatric-care-plan-complex-needs-contents-2",
     "title": "What a Pediatric Care Plan Should Contain for a Child With Complex Needs",
     "excerpt": "A clear, parent-friendly checklist of what belongs in your child's pediatric care plan so every provider, caregiver, and family member works from the same page.",
