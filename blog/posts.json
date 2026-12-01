@@ -1,5 +1,89 @@
 [
   {
+    "slug": "store-pediatric-documents-both-parents-access",
+    "title": "How to Store Pediatric Medical Documents So Both Parents Can Reach Them",
+    "excerpt": "A simple, shared system for keeping your child's medical paperwork where both parents can reach it — whether you live together, apart, or trade off appointments.",
+    "metaDescription": "Learn how to store pediatric medical documents so both parents can access them anytime. A practical, shared-access system to keep your child's records organized.",
+    "tags": [
+      "pediatric medical records",
+      "shared document storage",
+      "parent organization",
+      "pediatric paperwork",
+      "medical document access"
+    ],
+    "topic": "Medical Paperwork & Organisation",
+    "clusterKey": "organising",
+    "iso": "2026-12-01",
+    "prettyDate": "December 1, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Can both parents get access to the online patient portals?",
+        "a": "In most cases, yes. Many health systems allow more than one parent or guardian to have their own portal login tied to the same child, often called proxy or caregiver access. You typically request it through the clinic's medical records team or front desk, and each parent completes their own form. If a system only allows one account, ask the office about their policy for a second guardian, since rules vary by practice and by your custody or guardianship paperwork."
+      },
+      {
+        "q": "How should separated or divorced parents share medical documents?",
+        "a": "Use a neutral shared folder both parents can access independently, plus matching binders in each home. Agree up front on who uploads documents after each appointment, how quickly they get added, and that neither parent removes files the other may need. Keep the focus on records and logistics, and if your custody arrangement specifies how medical information is shared, follow that and keep a copy in the folder for reference."
+      }
+    ]
+  },
+  {
+    "slug": "organize-pediatric-dme-supply-paperwork-2",
+    "title": "How to Organize Pediatric DME and Supply Paperwork: A Parent's System",
+    "excerpt": "Durable medical equipment and supplies come with a mountain of paperwork. Here's a calm, practical way to organize it all so nothing slips through the cracks.",
+    "metaDescription": "Learn how to organize pediatric DME and supply paperwork so refills, authorizations, and reorders stay on track. A simple, parent-friendly filing system.",
+    "tags": [
+      "pediatric DME paperwork",
+      "durable medical equipment",
+      "medical supply organization",
+      "pediatric care navigation",
+      "insurance authorization"
+    ],
+    "topic": "Medical Paperwork & Organisation",
+    "clusterKey": "organising",
+    "iso": "2026-12-01",
+    "prettyDate": "December 1, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I keep track of pediatric DME reorder and authorization dates?",
+        "a": "Set calendar reminders a few days before you'll run out of each supply to allow for shipping delays, and note every authorization's expiration date with a reminder 4 to 6 weeks ahead, since renewals often need updated physician orders and insurance review."
+      },
+      {
+        "q": "How long should I keep pediatric DME paperwork?",
+        "a": "Keep authorization letters, physician orders, and delivery records for as long as your child uses the equipment plus a reasonable window afterward for billing questions. Hold billing and explanation-of-benefits documents until charges are settled, and when unsure, keep the document rather than discarding it."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-iep-not-being-followed-3",
+    "title": "What to Do If Your Child's Pediatric IEP Is Not Being Followed",
+    "excerpt": "When the IEP you worked so hard to build isn't being honored at school, here's how to document what's happening, raise it clearly, and get services back on track.",
+    "metaDescription": "If your child's pediatric IEP is not being followed, here's a calm, step-by-step guide to document, communicate, and escalate so services get back on track.",
+    "tags": [
+      "pediatric IEP",
+      "IEP not being followed",
+      "special education",
+      "504 plan",
+      "school advocacy"
+    ],
+    "topic": "School, IEP & 504 Plans",
+    "clusterKey": "school-iep",
+    "iso": "2026-12-01",
+    "prettyDate": "December 1, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Can I request an IEP meeting if the plan isn't being followed?",
+        "a": "Yes. Parents can request an IEP team meeting in writing at any time to address implementation concerns. Email the case manager and special education coordinator, state your specific concerns, attach your documentation, and ask to meet within a reasonable timeframe."
+      },
+      {
+        "q": "What if the school says they don't have staff or resources to follow the IEP?",
+        "a": "Staffing shortages don't remove your child's right to the services listed in the IEP. Ask in writing what the school's plan is to deliver the agreed services, over what timeframe, and whether missed services will be made up. Keep the focus on the written commitment."
+      }
+    ]
+  },
+  {
     "slug": "who-at-school-manages-pediatric-health-care-plan",
     "title": "Who at School Is Responsible for Your Child's Pediatric Health Care Plan Day to Day?",
     "excerpt": "When your child has a health care plan at school, it helps to know exactly which staff member handles what. Here's a plain-language guide to the day-to-day roles.",
