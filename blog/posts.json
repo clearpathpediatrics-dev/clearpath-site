@@ -1,5 +1,89 @@
 [
   {
+    "slug": "who-at-school-manages-pediatric-health-care-plan",
+    "title": "Who at School Is Responsible for Your Child's Pediatric Health Care Plan Day to Day?",
+    "excerpt": "When your child has a health care plan at school, it helps to know exactly which staff member handles what. Here's a plain-language guide to the day-to-day roles.",
+    "metaDescription": "Learn who at school manages your child's pediatric health care plan day to day, from the school nurse to teachers and aides, so you know exactly who to call.",
+    "tags": [
+      "pediatric health care plan",
+      "school nurse responsibilities",
+      "504 plan",
+      "IEP",
+      "school health management"
+    ],
+    "topic": "School, IEP & 504 Plans",
+    "clusterKey": "school-iep",
+    "iso": "2026-11-30",
+    "prettyDate": "November 30, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Who should I contact first when my child's school health care plan needs a change?",
+        "a": "Start with the school nurse, who usually owns the master document and trains other staff. If updated orders come from your child's licensed provider, the nurse typically incorporates them and re-briefs staff. If there's no regular on-site nurse, ask the front office for the designated health contact and get that name and email in writing."
+      },
+      {
+        "q": "Is the teacher responsible for my child's medical care during the school day?",
+        "a": "No. Teachers are not medical providers and shouldn't make clinical judgments. A teacher's role is to follow the written, agreed-upon steps in the plan — watching for what the document lists, taking the specified actions, and calling the nurse or emergency services exactly as directed. Clinical decisions stay with your child's licensed healthcare providers."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-medical-input-school-meeting",
+    "title": "How to Bring Your Pediatric Medical Team's Input Into a School Meeting",
+    "excerpt": "A practical guide for parents on gathering, translating, and presenting your child's medical team's input at an IEP or 504 meeting — without losing the thread.",
+    "metaDescription": "Learn how to bring your pediatric medical team's input into an IEP or 504 school meeting so your child's providers and school stay on the same page.",
+    "tags": [
+      "pediatric IEP meeting",
+      "504 plan",
+      "pediatric medical input",
+      "school health plan",
+      "care navigation"
+    ],
+    "topic": "School, IEP & 504 Plans",
+    "clusterKey": "school-iep",
+    "iso": "2026-11-30",
+    "prettyDate": "November 30, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I present medical input in a school meeting without overwhelming people?",
+        "a": "Lead with function rather than diagnosis: describe what your child needs to do during the day and what your providers have documented to support it. Bring copies of a provider letter, offer one for the file, and keep a short written list of the points you want captured in the plan."
+      },
+      {
+        "q": "What if the school asks a medical question I can't answer?",
+        "a": "It's fine to say the question is clinical and that you'll follow up with your child's provider. Write it down, route it back to your medical team, and bring their answer — ideally in writing — to the next conversation, keeping clinical decisions with your licensed providers."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-secondary-insurance-alongside-primary-2",
+    "title": "How Secondary Insurance Works Alongside Primary for Your Child: A Pediatric Billing Guide",
+    "excerpt": "If your child has two insurance plans, understanding which one pays first can save you confusion and stress. Here's how primary and secondary coverage work together.",
+    "metaDescription": "Learn how secondary insurance works alongside primary coverage for your child, including coordination of benefits, EOBs, and billing order, so you can plan with conf",
+    "tags": [
+      "pediatric secondary insurance",
+      "coordination of benefits",
+      "child dual insurance coverage",
+      "pediatric billing",
+      "primary vs secondary insurance"
+    ],
+    "topic": "Bills, EOBs & What Care Costs",
+    "clusterKey": "billing-eob",
+    "iso": "2026-11-30",
+    "prettyDate": "November 30, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do insurers decide which plan is primary for a child?",
+        "a": "Insurers typically use the \"birthday rule\": the parent whose birthday falls earlier in the calendar year (month and day, not birth year) usually holds the primary plan. Exceptions apply for divorce, custody orders, or when Medicaid is involved, since Medicaid is generally the payer of last resort. Confirm the correct order with your plans in writing."
+      },
+      {
+        "q": "What is coordination of benefits?",
+        "a": "Coordination of benefits (COB) is how two insurers share information and divide responsibility for a claim so they don't overpay or double-pay. The primary plan processes first, then the secondary plan handles the remaining balance. Keeping COB information current with both plans prevents claims from stalling and surprise bills."
+      }
+    ]
+  },
+  {
     "slug": "document-pediatric-equipment-need-insurance-request-3",
     "title": "How to Document Pediatric Equipment Need for an Insurance Request: A Parent's Guide",
     "excerpt": "A practical, step-by-step guide to organizing the paperwork and clinical documentation your child's insurer typically wants when you request durable medical equipment.",
