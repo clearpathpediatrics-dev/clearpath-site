@@ -1,5 +1,93 @@
 [
   {
+    "slug": "pediatric-test-result-never-came-back-2",
+    "title": "What to Do When a Pediatric Test Result Never Comes Back: A Parent's Follow-Up Guide",
+    "excerpt": "When your child's lab or imaging result never shows up, waiting in silence is stressful. Here's a calm, step-by-step way to track it down and close the loop.",
+    "metaDescription": "Missing a pediatric test result? Learn exactly how to track down lab and imaging results, who to call, and how to follow up so nothing falls through the cracks.",
+    "tags": [
+      "pediatric test results",
+      "care team coordination",
+      "pediatric lab follow-up",
+      "pediatric care navigation",
+      "parent health advocacy"
+    ],
+    "topic": "Care Team Coordination",
+    "clusterKey": "coordination",
+    "iso": "2026-12-02",
+    "prettyDate": "December 2, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Who should I call first if my child's test result is missing?",
+        "a": "Call the office that ordered the test first — usually your pediatrician or the requesting specialist. Ask directly whether they've received the result from the date it was taken. If they have it but never called, ask them to review it and follow up with you. If they don't have it, ask them to locate it or re-request it from the lab. Keeping the ordering provider accountable for the whole loop prevents you from bouncing between offices with no one in charge."
+      },
+      {
+        "q": "How should I follow up so a test result doesn't get lost again?",
+        "a": "Put your request in writing through the patient portal so there's a time-stamped record. Include the test name, date, and facility. Ask for a specific timeline for when you'll hear back, write down the name of anyone you speak with and what they promised, and set your own reminder to follow up. If you've followed up twice with no result, ask for the nurse line or care coordinator and request that your message be escalated."
+      }
+    ]
+  },
+  {
+    "slug": "track-pediatric-specialist-responsibilities-3",
+    "title": "How to Keep Track of What Each Pediatric Specialist Is Responsible For",
+    "excerpt": "When your child sees several specialists, it's easy to lose track of who handles what. Here's a practical, parent-friendly way to map each specialist's role.",
+    "metaDescription": "Learn how to keep track of what each pediatric specialist is responsible for with a simple parent system that reduces confusion and keeps your child's care organized",
+    "tags": [
+      "pediatric specialist coordination",
+      "care team organization",
+      "parent navigation",
+      "complex pediatric care",
+      "pediatric care team"
+    ],
+    "topic": "Care Team Coordination",
+    "clusterKey": "coordination",
+    "iso": "2026-12-02",
+    "prettyDate": "December 2, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I figure out what each pediatric specialist actually handles?",
+        "a": "Ask directly at each appointment: which parts of your child's care they manage, which belong to another provider, and who to contact between visits. Write the answers in your own words, and confirm who takes the lead whenever two specialists overlap on the same issue."
+      },
+      {
+        "q": "Is it my job to coordinate my child's specialists?",
+        "a": "No. Coordinating care is the responsibility of your child's licensed providers. Your role is to stay organized enough to ask good questions, flag gaps, and keep each provider informed of what the others are doing — managing the information, not the medicine."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-medication-reconciliation-how-to-ask-3",
+    "title": "What a Pediatric Medication Reconciliation Is and How to Ask for One",
+    "excerpt": "A medication reconciliation keeps your child's medication list accurate across every provider. Here's what it is and how to request one with confidence.",
+    "metaDescription": "Learn what a pediatric medication reconciliation is, why it matters, and exactly how to ask your child's providers for one to keep every medication list accurate.",
+    "tags": [
+      "pediatric medication reconciliation",
+      "pediatric medication list",
+      "medical paperwork organization",
+      "pediatric care navigation",
+      "parent medication safety"
+    ],
+    "topic": "Medical Paperwork & Organisation",
+    "clusterKey": "organising",
+    "iso": "2026-12-02",
+    "prettyDate": "December 2, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "What is a pediatric medication reconciliation?",
+        "a": "It's a careful side-by-side review where a provider or pharmacist compares the medications your child is actually taking against what's in their records, so everyone works from one accurate, current list of names, doses, schedules, and whether each item is still active."
+      },
+      {
+        "q": "How do I ask my child's provider for a medication reconciliation?",
+        "a": "Ask in plain language, such as: 'I'd like to do a medication reconciliation today to make sure your records match what my child is actually taking.' Bring your current list or the bottles, walk through each item, and request an updated printed or portal copy before you leave."
+      },
+      {
+        "q": "What should I bring to a medication reconciliation?",
+        "a": "Bring a written list of every current medication, dose, and schedule, the actual bottles if you're unsure, any discharge or specialist notes with recent changes, a list of over-the-counter items and supplements, and notes on anything recently stopped."
+      }
+    ]
+  },
+  {
     "slug": "store-pediatric-documents-both-parents-access",
     "title": "How to Store Pediatric Medical Documents So Both Parents Can Reach Them",
     "excerpt": "A simple, shared system for keeping your child's medical paperwork where both parents can reach it — whether you live together, apart, or trade off appointments.",
