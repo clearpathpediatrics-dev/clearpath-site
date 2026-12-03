@@ -1,5 +1,89 @@
 [
   {
+    "slug": "prepare-home-pediatric-equipment-delivery",
+    "title": "How to Prepare Your Home Before Pediatric Medical Equipment Is Delivered",
+    "excerpt": "A practical, room-by-room guide to getting your home ready before your child's medical equipment arrives, so delivery day feels calm and organized.",
+    "metaDescription": "Learn how to prepare your home before pediatric DME delivery, from clearing space to power and access, so setup day goes smoothly and stress-free.",
+    "tags": [
+      "pediatric DME",
+      "home medical equipment",
+      "pediatric home nursing",
+      "equipment delivery prep",
+      "pediatric care navigation"
+    ],
+    "topic": "Home Nursing, DME & Supplies",
+    "clusterKey": "home-dme",
+    "iso": "2026-12-03",
+    "prettyDate": "December 3, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "What should I do about power, water, and backup needs before pediatric equipment is delivered?",
+        "a": "Locate outlets near your chosen spot so cords don't cross walkways, and avoid overloaded power strips. Ask the supplier about battery backup length and whether to notify your utility company that your home relies on powered medical equipment. If the device needs cleaning or water, pick a spot near a sink."
+      },
+      {
+        "q": "How do I keep the space safe for other children and pets?",
+        "a": "Plan ahead for curiosity: use cord covers, keep outlets and small parts out of reach, and make a plan to keep toddlers and pets out of the room during setup and whenever the equipment is running. Remove easy temptations around the new equipment rather than overhauling the whole home."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-dme-arrives-broken-or-wrong-2",
+    "title": "What to Do When Pediatric DME Arrives Broken or Wrong: A Parent's Step-by-Step Guide",
+    "excerpt": "When your child's home medical equipment shows up damaged or incorrect, a calm, organized response gets it fixed faster. Here's exactly what to do first.",
+    "metaDescription": "Pediatric DME arrived broken or wrong? Learn exactly who to call, what to document, and how to get a fast replacement so your child isn't left waiting.",
+    "tags": [
+      "pediatric DME",
+      "home medical equipment",
+      "broken equipment replacement",
+      "DME supplier",
+      "pediatric care navigation"
+    ],
+    "topic": "Home Nursing, DME & Supplies",
+    "clusterKey": "home-dme",
+    "iso": "2026-12-03",
+    "prettyDate": "December 3, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Who do I call first when pediatric equipment arrives broken or wrong?",
+        "a": "Call the DME supplier that shipped the equipment first — they handle the product, replacement, and shipping. Have your order number, your child's name and date of birth, and your photos and paperwork ready. State clearly whether the item is broken or incorrect, and ask how the replacement will be handled, how long it will take, and whether they need anything from your child's ordering provider."
+      },
+      {
+        "q": "What if the supplier says the order matches but it's wrong for my child?",
+        "a": "If the supplier delivered exactly what the paperwork specified but it doesn't fit your child, the fix usually lives with the ordering provider or clinic. Contact their office, explain the mismatch, and ask whether a corrected order needs to be sent to the supplier. Keep notes on both sides so neither assumes the other is handling it, and ask what interim options exist while the correct equipment is arranged."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-handover-document-new-provider-3",
+    "title": "How to Prepare a Pediatric Handover Document for a New Provider",
+    "excerpt": "Starting with a new specialist or clinic? Here's how to build a clear, organized pediatric handover document so your child's new provider understands their story from day one.",
+    "metaDescription": "Learn how to prepare a clear pediatric handover document for a new provider so your child's next appointment starts with the full picture, not a blank page.",
+    "tags": [
+      "pediatric handover document",
+      "new provider onboarding",
+      "pediatric care coordination",
+      "pediatric medical summary",
+      "care team communication"
+    ],
+    "topic": "Care Team Coordination",
+    "clusterKey": "coordination",
+    "iso": "2026-12-03",
+    "prettyDate": "December 3, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I decide what to leave out of a pediatric handover document?",
+        "a": "A handover document is a summary, not a complete archive. Include anything that would change how the new provider approaches the visit, and leave out day-by-day details and old resolved issues. The full medical record remains the source of truth — your document points the provider to it. Only write what your licensed providers have already told you, in their words, and never guess at a diagnosis, dose, or clinical interpretation."
+      },
+      {
+        "q": "How do I share the handover document with a new provider?",
+        "a": "Whenever possible, send it ahead of the first appointment rather than handing it over in the waiting room. Call the new office to ask how they prefer to receive it — a secure portal message, fax, or printed copy at intake — and ask that it be added to the chart before the visit. Bring a printed backup for yourself, and if both parents attend, make sure you each have an identical, up-to-date version."
+      }
+    ]
+  },
+  {
     "slug": "pediatric-test-result-never-came-back-2",
     "title": "What to Do When a Pediatric Test Result Never Comes Back: A Parent's Follow-Up Guide",
     "excerpt": "When your child's lab or imaging result never shows up, waiting in silence is stressful. Here's a calm, step-by-step way to track it down and close the loop.",
