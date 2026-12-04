@@ -1,5 +1,89 @@
 [
   {
+    "slug": "ask-pediatrician-second-opinion-without-offending-3",
+    "title": "How to Ask Your Pediatrician for a Second Opinion Without Offending Them",
+    "excerpt": "Wondering how to request a second opinion without hurting your relationship with your pediatrician? Here's how to ask respectfully, prepare well, and keep everyone on the same team.",
+    "metaDescription": "Learn how to ask your pediatrician for a second opinion without damaging the relationship, with respectful scripts and prep tips for calmer, clearer care.",
+    "tags": [
+      "pediatric second opinion",
+      "pediatrician communication",
+      "specialist referral",
+      "parent advocacy",
+      "pediatric care navigation"
+    ],
+    "topic": "Second Opinions & Specialist Referrals",
+    "clusterKey": "second-opinion",
+    "iso": "2026-12-04",
+    "prettyDate": "December 4, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I ask my pediatrician for a second opinion politely?",
+        "a": "Lead with appreciation, explain that you want to feel confident about the decision, and invite your pediatrician to help. A phrase like \"I value your care and want to be sure about this — would you help me arrange a second opinion or recommend someone?\" frames it as collaboration, not a challenge."
+      },
+      {
+        "q": "Will asking for a second opinion hurt my relationship with my pediatrician?",
+        "a": "In almost all cases, no. Second opinions are a routine part of medicine. Keeping your pediatrician informed, sharing what the second provider says, and continuing to treat them as a partner usually keeps the relationship strong."
+      }
+    ]
+  },
+  {
+    "slug": "pediatric-supply-inventory-never-run-out-3",
+    "title": "How to Keep a Pediatric Supply Inventory So You Never Run Out",
+    "excerpt": "A simple, repeatable system for tracking your child's home medical supplies, so you always know what you have, what's running low, and when to reorder.",
+    "metaDescription": "Learn how to build a pediatric supply inventory system that tracks DME and home nursing supplies so you reorder on time and never run out at home.",
+    "tags": [
+      "pediatric supply inventory",
+      "home nursing supplies",
+      "pediatric DME tracking",
+      "reorder medical supplies",
+      "pediatric care navigation"
+    ],
+    "topic": "Home Nursing, DME & Supplies",
+    "clusterKey": "home-dme",
+    "iso": "2026-12-04",
+    "prettyDate": "December 4, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "How do I actually track what's left without counting everything daily?",
+        "a": "Pick one consistent day each week to do a quick scan of your supply area against each item's reorder trigger, and keep a running 'grab list' where you note anything the moment you open its last box or pack. This keeps tracking to a couple of minutes while catching low items right away."
+      },
+      {
+        "q": "What should I do if a supply is about to run out before it ships?",
+        "a": "Call your supplier immediately to ask about expedited shipping or a partial bridge shipment, with your item description and account details ready. If it involves something essential to your child's daily care and can't be resolved quickly, contact your child's provider's office so they're aware and can advise on next steps."
+      }
+    ]
+  },
+  {
+    "slug": "who-to-call-pediatric-feeding-pump-vent-alarms",
+    "title": "Who to Call When a Pediatric Feeding Pump or Vent Alarms at Home",
+    "excerpt": "When a feeding pump or ventilator alarms at 2 a.m., you shouldn't have to guess who to call. Here's how to organize the right contacts so help is one step away.",
+    "metaDescription": "A parent's guide to who to call when a pediatric feeding pump or vent alarms at home, so you can organize your contacts and respond calmly in the moment.",
+    "tags": [
+      "pediatric home nursing",
+      "feeding pump alarm",
+      "pediatric ventilator",
+      "DME support",
+      "home medical equipment"
+    ],
+    "topic": "Home Nursing, DME & Supplies",
+    "clusterKey": "home-dme",
+    "iso": "2026-12-04",
+    "prettyDate": "December 4, 2026",
+    "readMinutes": 5,
+    "faq": [
+      {
+        "q": "Who to call when a pediatric feeding pump or ventilator alarms at home?",
+        "a": "For a device or equipment problem — a pump alarming, a vent error, a weak battery, or a circuit issue — your DME company's 24/7 technical support line is usually the right call. For questions about your child's breathing or feeding tolerance, contact your pulmonology, GI, or home-health nursing team following the escalation steps they gave you. For any sign of true distress, follow your emergency plan and call 911 first."
+      },
+      {
+        "q": "What information should I have ready when I call about an equipment alarm?",
+        "a": "Keep these near your contact list: your child's name and date of birth; the device make, model, and serial number; the exact alarm message or light showing; and the provider or agency that set up the equipment. Note any steps you've already tried so you can relay them accurately to a nurse or provider later."
+      }
+    ]
+  },
+  {
     "slug": "prepare-home-pediatric-equipment-delivery",
     "title": "How to Prepare Your Home Before Pediatric Medical Equipment Is Delivered",
     "excerpt": "A practical, room-by-room guide to getting your home ready before your child's medical equipment arrives, so delivery day feels calm and organized.",
